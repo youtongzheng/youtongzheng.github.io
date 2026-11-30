@@ -149,7 +149,7 @@ Not as a rule. I judge your progress by what you produce, not by where you sit. 
 
 <div class="rule" markdown="1">
 ### 7. How should I manage my code and data?
-Make sure your formal work can be reproduced: a paper, a formal presentation, or an important result you haven't published yet but may want to come back to. Keep the scripts, the data and where it came from, and the settings, so that months later you or someone else can rerun them and get the same result.
+Make sure your formal work can be reproduced: a paper, a formal presentation, or an important result you haven't published yet but may want to come back to. For each one, keep a self-contained folder that runs end to end, from downloading the data to the final figure, with a README that explains every step. Raw data is often too large to include; then the README must say exactly how to download the same data. The test: a future student, or you a year from now, can point an AI agent at the folder and get the same figures without having to ask you anything. Give your agent [reproducibility-rules.md](/files/reproducibility-rules.md) and it will know what the folder needs.
 </div>
 
 </div>

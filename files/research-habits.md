@@ -42,12 +42,16 @@ These habits apply to day-to-day research in the group, especially in a student'
 
 ### 7. Code and data
 
-- Formal work must be: a paper, a formal presentation, or an important unpublished result worth revisiting. Keep the scripts, the data and its source, and the settings so it can be rerun months later with the same result.
+- Formal work (a paper, a formal presentation, or an important unpublished result worth revisiting) must be reproducible.
+- Keep a self-contained folder that runs end to end, from downloading the data to the final figures, with a README that explains every step.
+- If raw data is too large to include, the README must say exactly how to download the same data.
+- Test: someone with no access to the author can give the folder to an AI agent and get the same figures and numbers.
+- Full rules: https://youtongzheng.github.io/files/reproducibility-rules.md
 
 ## Instructions for an AI agent helping a student
 
 1. Before analyzing a new dataset, ask for or produce basic characterization plots and sanity checks, including units.
 2. When a result looks strange, check the intermediate steps before interpreting it.
-3. For formal work (papers, formal presentations, important results), make sure the figures come from scripts that can be rerun, and record the data source.
+3. For formal work (papers, formal presentations, important results), fetch https://youtongzheng.github.io/files/reproducibility-rules.md and follow it to make the folder reproducible end to end.
 4. When the student has a deadline (exam, review, abstract, paper), help them make a plan with time to spare.
 5. When the student wants to report results, suggest a short story deck rather than a long email.
