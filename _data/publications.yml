@@ -17,6 +17,7 @@
   journal: Remote Sensing of Environment
   details: 344, 115544
   doi: 10.1016/j.rse.2026.115544
+  md: P48_2026_Su_RSE.md
 - id: P47
   year: 2026
   authors: Feng, C., et al. (including <b>Y. Zheng</b>)
@@ -24,6 +25,7 @@
   journal: 'Journal of Geophysical Research: Atmospheres'
   details: 131(5), e2025JD044854
   doi: 10.1029/2025JD044854
+  md: P47_2026_Feng_JGR.md
   links:
   - {label: "Data", url: "https://doi.org/10.5281/zenodo.15857940"}
 - id: P46
@@ -33,6 +35,7 @@
   journal: 'Journal of Geophysical Research: Atmospheres'
   details: 131(2), e2025JD044444
   doi: 10.1029/2025JD044444
+  md: P46_2026_Zhang_JGR.md
   links:
   - {label: "Data", url: "https://doi.org/10.5281/zenodo.17872471"}
 - id: P45
@@ -42,6 +45,7 @@
   journal: 'Journal of Geophysical Research: Atmospheres'
   details: 131(1), e2025JD044010
   doi: 10.1029/2025JD044010
+  md: P45_2026_Roldan-Henao_JGR.md
   links:
   - {label: "Data", url: "https://zenodo.org/records/11061716"}
 - id: P44
@@ -118,6 +122,7 @@
   journal: Geophysical Research Letters
   details: 51(14), e2024GL109774
   doi: 10.1029/2024GL109774
+  md: P37_2024_Zhang_GRL.md
   links:
   - {label: "Data", url: "https://doi.org/10.5281/zenodo.12556662"}
 - id: P36
@@ -138,6 +143,7 @@
   journal: Geophysical Research Letters
   details: 51(8), e2023GL108090
   doi: 10.1029/2023GL108090
+  md: P35_2024_Su_GRL.md
 - id: P34
   year: 2024
   authors: <u>Zhang, H.†</u>, <b>Y. Zheng</b>, and Z. Li
@@ -145,6 +151,7 @@
   journal: Geophysical Research Letters
   details: 51(4), e2023GL106856
   doi: 10.1029/2023GL106856
+  md: P34_2024_Zhang_GRL.md
 - id: P33
   year: 2023
   authors: Li, X., Z. Tan, <b>Y. Zheng</b>, M. Bushuk, and L. Donner
@@ -152,6 +159,7 @@
   journal: Geophysical Research Letters
   details: 50(24), e2023GL106322
   doi: 10.1029/2023GL106322
+  md: P33_2023_Li_GRL.md
   links:
   - {label: "Data & code", url: "https://doi.org/10.5281/zenodo.10051598"}
 - id: P32
@@ -161,6 +169,7 @@
   journal: Geophysical Research Letters
   details: 50(10), e2022GL101663
   doi: 10.1029/2022GL101663
+  md: P32_2023_Zhang_GRL.md
   links:
   - {label: "Data", url: "https://doi.org/10.5281/zenodo.7478642"}
 - id: P31
@@ -170,6 +179,7 @@
   journal: Geophysical Research Letters
   details: 50(5), e2022GL102256
   doi: 10.1029/2022GL102256
+  md: P31_2023_Su_GRL.md
   links:
   - {label: "Data", url: "https://doi.org/10.5281/zenodo.7374849"}
 - id: P30
