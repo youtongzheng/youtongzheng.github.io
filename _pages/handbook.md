@@ -154,7 +154,7 @@ Make sure your formal work can be reproduced: a paper, a formal presentation, or
 
 <div class="rule" markdown="1">
 ### 8. How should I use AI agents?
-Use them every day. I expect everyone in the group to be fluent with AI agents: join the group's Claude team and come to AI Agent Day on Fridays. Offload the work, not the thinking. Before you trust a result, check it against something the agent didn't make, such as observations, a reference run, or a number you recompute yourself; "it ran" is not a check. You should be able to explain every number without the agent. When you're learning something new or developing an idea, think first, then ask the agent what's wrong with your understanding. The agent proposes; you decide.
+Use them heavily, and know when not to. Everyone uses AI agents now; what sets you apart is knowing when to use them and when not to, and when to trust them and when not to. Use them for the work: code, data processing, literature, turning analyses into reusable tools. Don't use them to replace your thinking: when you're learning something new or developing an idea, think first, then ask the agent what's wrong with your understanding. Trust a result only after you've checked it against something the agent didn't make, such as observations, a reference run, or a number you recompute yourself; "it ran" is not a check. If you can't explain a number without the agent, don't trust it yet. Join the group's Claude team and come to AI Agent Day on Fridays to learn from each other.
 </div>
 
 </div>

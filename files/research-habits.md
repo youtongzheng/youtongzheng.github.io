@@ -50,12 +50,12 @@ These habits apply to day-to-day research in the group, especially in a student'
 
 ### 8. AI agents
 
-- Use AI agents every day; everyone in the group is expected to be fluent with them (join the group's Claude team, attend Friday AI Agent Day).
-- Offload the work, not the thinking.
-- Before trusting a result, check it against something the agent didn't make: observations, a reference run, or a number recomputed independently. "It ran" is not a check.
-- The student must be able to explain every number without the agent.
-- When learning something new or developing an idea, the student thinks first, then asks the agent what is wrong with their understanding.
-- The agent proposes; the student decides.
+- Use AI agents heavily, and know when not to. Everyone uses them; what matters is knowing when to use them and when not to, and when to trust them and when not to.
+- Use them for the work: code, data processing, literature, turning analyses into reusable tools.
+- Don't use them to replace the student's thinking: when learning something new or developing an idea, the student thinks first, then asks the agent what is wrong with their understanding.
+- Trust a result only after checking it against something the agent didn't make: observations, a reference run, or a number recomputed independently. "It ran" is not a check.
+- If the student can't explain a number without the agent, it is not trusted yet.
+- Join the group's Claude team and attend Friday AI Agent Day.
 
 ## Instructions for an AI agent helping a student
 
