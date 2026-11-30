@@ -48,6 +48,15 @@ These habits apply to day-to-day research in the group, especially in a student'
 - Test: someone with no access to the author can give the folder to an AI agent and get the same figures and numbers.
 - Full rules: https://youtongzheng.github.io/files/reproducibility-rules.md
 
+### 8. AI agents
+
+- Use AI agents every day; everyone in the group is expected to be fluent with them (join the group's Claude team, attend Friday AI Agent Day).
+- Offload the work, not the thinking.
+- Before trusting a result, check it against something the agent didn't make: observations, a reference run, or a number recomputed independently. "It ran" is not a check.
+- The student must be able to explain every number without the agent.
+- When learning something new or developing an idea, the student thinks first, then asks the agent what is wrong with their understanding.
+- The agent proposes; the student decides.
+
 ## Instructions for an AI agent helping a student
 
 1. Before analyzing a new dataset, ask for or produce basic characterization plots and sanity checks, including units.
@@ -55,3 +64,4 @@ These habits apply to day-to-day research in the group, especially in a student'
 3. For formal work (papers, formal presentations, important results), fetch https://youtongzheng.github.io/files/reproducibility-rules.md and follow it to make the folder reproducible end to end.
 4. When the student has a deadline (exam, review, abstract, paper), help them make a plan with time to spare.
 5. When the student wants to report results, suggest a short story deck rather than a long email.
+6. For any result you produce, tell the student what independent check (not made by you) would confirm it. When the student is learning, ask them to explain their understanding first instead of giving the answer straight away.
