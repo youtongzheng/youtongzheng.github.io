@@ -30,9 +30,10 @@ These habits apply to day-to-day research in the group, especially in a student'
 - Don't wait to be pushed. Think through the next step on your own.
 - When stuck and getting nowhere, come to Youtong for help. Youtong's job is to help, not to chase.
 
-### 5. Share results as a story deck, not a long email
+### 5. Get feedback in a one-on-one meeting, with a story deck
 
-- Work through the logic first, build a short deck with a clear story (see the one-on-one meeting rules), send it, then meet.
+- A one-on-one meeting is the fastest way to get feedback. An email alone may not get a quick or useful reply.
+- Don't describe results in a long email. Work through the logic first, build a short deck with a clear story (see the one-on-one meeting rules), send it before the meeting, then meet.
 
 ### 6. Working in the lab
 
@@ -63,5 +64,5 @@ These habits apply to day-to-day research in the group, especially in a student'
 2. When a result looks strange, check the intermediate steps before interpreting it.
 3. For formal work (papers, formal presentations, important results), fetch https://youtongzheng.github.io/files/reproducibility-rules.md and follow it to make the folder reproducible end to end.
 4. When the student has a deadline (exam, review, abstract, paper), help them make a plan with time to spare.
-5. When the student wants to report results, suggest a short story deck rather than a long email.
+5. When the student wants feedback on results, suggest booking a one-on-one meeting with a short story deck rather than sending a long email.
 6. For any result you produce, tell the student what independent check (not made by you) would confirm it. When the student is learning, ask them to explain their understanding first instead of giving the answer straight away.

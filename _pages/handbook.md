@@ -138,8 +138,8 @@ No. Take initiative; don't wait to be pushed. Think through the next step on you
 </div>
 
 <div class="rule" markdown="1">
-### 5. How should I share my results with you?
-Send me a slide deck that tells a story, not a long email. Describing results in a long email is slow for both of us. Work through the logic yourself first, build a short deck with a clear story (see [One-on-one meetings](#one-on-one-meetings)), and send it to me. Then we meet and solve the problem together. One focused discussion beats days of back-and-forth email.
+### 5. How should I share my results and get feedback?
+Book a one-on-one meeting: it's the fastest way to get feedback. If you only send me an email, I can't promise a quick or useful reply. Don't describe results in a long email either; it's slow for both of us. Work through the logic yourself first, build a short deck with a clear story (see [One-on-one meetings](#one-on-one-meetings)), send it before we meet, and then we solve the problem together. One focused discussion beats days of back-and-forth email.
 </div>
 
 <div class="rule" markdown="1">
