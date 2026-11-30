@@ -35,7 +35,7 @@
   journal: 'Journal of Geophysical Research: Atmospheres'
   details: 131(2), e2025JD044444
   doi: 10.1029/2025JD044444
-  md: P46_2026_Zhang_JGR.md
+  pdf: P46_2026_Zhang_JGR.pdf
   links:
   - {label: "Data", url: "https://doi.org/10.5281/zenodo.17872471"}
 - id: P45
@@ -45,7 +45,7 @@
   journal: 'Journal of Geophysical Research: Atmospheres'
   details: 131(1), e2025JD044010
   doi: 10.1029/2025JD044010
-  md: P45_2026_Roldan-Henao_JGR.md
+  pdf: P45_2026_Roldan-Henao_JGR.pdf
   links:
   - {label: "Data", url: "https://zenodo.org/records/11061716"}
 - id: P44
@@ -348,6 +348,7 @@
   journal: 'Journal of Geophysical Research: Atmospheres'
   details: 124(23), 13026–13054
   doi: 10.1029/2019JD030758
+  pdf: P12_2019_Li_JGR.pdf
 - id: P11
   year: 2019
   authors: Zhang, J., H. Chen, Y. Zhu, H. Shi, <b>Y. Zheng</b>, X. Xia, et al.
@@ -355,6 +356,7 @@
   journal: Remote Sensing
   details: 11(13), 1538
   doi: 10.3390/rs11131538
+  pdf: P11_2019_Zhang_RemoteSens.pdf
 - id: P10
   year: 2019
   authors: <b>Zheng, Y.</b>
