@@ -35,6 +35,8 @@ For every talk you give, from group meetings to conferences.
 <div class="rule" markdown="1">
 ### 1. One slide, one message
 <p class="why">Show everything, and you show nothing. A crowded slide means you don't know your point yet.</p>
+The title states the point as a sentence. The body is one figure, or one big number, and about 20 words at most.
+
 <img src="/images/handbook/one-message.svg" alt="Bad: a 'Results' slide with ten bullet lines and four small plots. Good: the title states one finding as a sentence, and one large figure supports it.">
 </div>
 
@@ -45,25 +47,37 @@ For every talk you give, from group meetings to conferences.
 </div>
 
 <div class="rule" markdown="1">
-### 3. Build it up, tell a story
+### 3. Use your audience's words
+<p class="why">Your labels and acronyms are not their words. Each unfamiliar term costs them attention they need for your point.</p>
+Write every title so a colleague from another field understands it. Leave out internal labels (experiment names, variable names, code versions), and define each new term once, in plain words.
+
+<img src="/images/handbook/audience-words.svg" alt="Bad: a title full of acronyms and internal labels, an info strip, two number boxes, and three lines of footnotes and disclaimers. Good: a plain-sentence title, 'Polluted clouds hold more water in the model than in satellites', and one figure.">
+</div>
+
+<div class="rule" markdown="1">
+### 4. Build it up, tell a story
 <p class="why">Storytelling is the core of a good talk. Reveal one piece at a time.</p>
+Start with why the question matters, and reach your first result by slide 3 or 4.
+
 <img src="/images/handbook/build-up.svg" alt="Bad: four curves and two text boxes shown at once. Good: the same figure revealed in three clicks: observations, then the model, then an arrow on the gap.">
 </div>
 
 <div class="rule" markdown="1">
-### 4. Number your slides; cut everything else
+### 5. Number your slides; cut everything else
 <p class="why">Page numbers let your audience point to a slide when they ask a question. Logos, your institute name, and the date on every slide are noise: they belong on the title slide, if anywhere.</p>
+The same goes for printed caveats ("not causal", "preliminary"): say a caveat out loud when it matters, or put it on a backup slide.
+
 <img src="/images/handbook/clean-slides.svg" alt="Bad: a slide with a university logo in the corner, a footer with name, university, and meeting, and no slide number. Good: the same slide with only the title, the figure, and a small slide number.">
 </div>
 
 <div class="rule" markdown="1">
-### 5. Keep backup slides for the questions you expect
+### 6. Keep backup slides for the questions you expect
 <p class="why">Every talk has a time limit, so the main slides carry only what matters most. Everything else goes into backup slides after the end, ready for the questions you expect in Q&amp;A.</p>
 <img src="/images/handbook/backup-slides.svg" alt="Bad: slides ending in Thanks; an audience member asks 'What about winter?' and there is no slide to show. Good: main slides end with a key-message slide, followed by backup slides B1 to B3; the question points straight to B2.">
 </div>
 
 <div class="rule" markdown="1">
-### 6. Bonus: hook first, end on the takeaway
+### 7. Bonus: hook first, end on the takeaway
 <p class="why">Not required, but it makes a good talk better. If you can say it in one sentence, you know what you want to convey.</p>
 <img src="/images/handbook/hook-takeaway.svg" alt="Bad: Title, Outline, Data, Results, Thanks. Good: the talk opens with a hook and closes with a takeaway slide carrying the same message.">
 </div>
@@ -72,7 +86,7 @@ For every talk you give, from group meetings to conferences.
 ### Why these rules
 <p class="why">Every rule comes from two ideas.</p>
 
-**A talk is communication, not a judgment.** Many students treat a talk as being judged, so they try to prove themselves by showing everything they did: many slides, many figures, every detail. That confuses the audience. A talk is you and your audience working together on a bigger question. Ask "What do they need to understand?", not "How do I look?" Put the effort into your everyday work; in the talk, keep only what matters most.
+**A talk is communication, not a judgment.** Many students treat a talk as being judged, so they try to prove themselves by showing everything they did: many slides, many figures, every detail, every caveat. That confuses the audience. A talk is you and your audience working together on a bigger question. Ask "What do they need to understand?", not "How do I look?" Put the effort into your everyday work; in the talk, keep only what matters most.
 
 **Your audience owes you nothing.** Most of the time, they don't want to listen to you. Unless they are paid to be there, as a committee is, the only reason they stay is that your talk is worth their time. Every slide has to earn its place.
 </div>

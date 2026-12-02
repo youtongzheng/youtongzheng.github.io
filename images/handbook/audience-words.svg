@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 680 210" role="img" font-family="Helvetica, Arial, sans-serif">
+<title>Use your audience's words: a slide titled with acronyms and internal labels and covered in footnotes versus the same slide with a plain-sentence title and only the figure</title>
+<rect width="680" height="210" fill="#ffffff"/>
+<text x="170" y="20" text-anchor="middle" font-size="15" font-weight="bold" fill="#A32D2D">Bad</text>
+<text x="510" y="20" text-anchor="middle" font-size="15" font-weight="bold" fill="#0F6E56">Good</text>
+<rect x="20" y="30" width="300" height="169" rx="4" fill="none" stroke="#888780"/>
+<text x="30" y="48" font-size="10.5" font-weight="bold" fill="#2C2C2A">ΔLWP/ΔN_d (CTL-v3, P99-LOYO) tracks OBS-L2†</text>
+<text x="30" y="62" font-size="8" fill="#5F5E5A">Exp CTL-v3 · Win C30 · Grid G4 · Ver 2.1b‡</text>
+<path d="M50 72 L50 146 L200 146" fill="none" stroke="#888780" stroke-width="1.5"/>
+<path d="M58 140 L95 124 L130 104 L165 90 L195 84" fill="none" stroke="#378ADD" stroke-width="2"/>
+<path d="M58 138 L95 134 L130 131 L165 130 L195 129" fill="none" stroke="#D85A30" stroke-width="2"/>
+<rect x="212" y="74" width="98" height="30" rx="3" fill="#EEEDEA"/><text x="261" y="88" font-size="10" font-weight="bold" fill="#2C2C2A" text-anchor="middle">1.7× (P_L–P_U)</text><text x="261" y="99" font-size="7" fill="#5F5E5A" text-anchor="middle">not a CI; N16 unresolved</text>
+<rect x="212" y="110" width="98" height="30" rx="3" fill="#EEEDEA"/><text x="261" y="124" font-size="10" font-weight="bold" fill="#2C2C2A" text-anchor="middle">r = 0.13</text><text x="261" y="135" font-size="7" fill="#5F5E5A" text-anchor="middle">1° blocks; approx.</text>
+<text x="30" y="166" font-size="7.5" fill="#5F5E5A">† Not causal; not equivalence; not a skill estimate.</text>
+<text x="30" y="177" font-size="7.5" fill="#5F5E5A">‡ Preliminary product (not final). Diagnostic-only controls.</text>
+<text x="30" y="188" font-size="7.5" fill="#5F5E5A">Regridding differs by product; see backup B12–B17.</text>
+<rect x="360" y="30" width="300" height="169" rx="4" fill="none" stroke="#888780"/>
+<text x="372" y="54" font-size="12" font-weight="bold" fill="#2C2C2A">Polluted clouds hold more water</text>
+<text x="372" y="70" font-size="12" font-weight="bold" fill="#2C2C2A">in the model than in satellites</text>
+<path d="M390 82 L390 176 L630 176" fill="none" stroke="#888780" stroke-width="1.5"/>
+<path d="M400 166 L460 142 L520 114 L580 96 L625 88" fill="none" stroke="#378ADD" stroke-width="3"/>
+<path d="M400 164 L460 160 L520 157 L580 156 L625 155" fill="none" stroke="#D85A30" stroke-width="3"/>
+<text x="628" y="84" font-size="11" font-weight="bold" fill="#378ADD" text-anchor="end">Model</text>
+<text x="628" y="150" font-size="11" font-weight="bold" fill="#D85A30" text-anchor="end">Satellite</text>
+<text x="650" y="192" font-size="13" font-weight="bold" fill="#2C2C2A" text-anchor="end">7</text>
+</svg>
