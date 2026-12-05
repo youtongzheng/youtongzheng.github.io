@@ -2,6 +2,24 @@
 # /ai-agent-day/ lists all of them. Source: Wiki/AI Agent Day in Y. Zheng's vault.
 # Public text only: describe methods and lessons, never unpublished numbers or results.
 
+- number: 7
+  date: 2026-12-04
+  title: "Our GPU reads, frontier models think"
+  talks:
+    - "Ashish Bhattarai, *Running language models locally on our new GPU workstations*"
+    - "Ashish Bhattarai, *Developing reusable AI agents across all our projects*"
+  summary: >-
+    Ashish introduced the group's three new desk-sized GPU workstations and showed how to run an open-weight
+    language model on them, so that prompts and unpublished data never leave the machine and bulk jobs cost
+    nothing per use. The trade-off is a less capable model: asked for the vapour pressure of water at 80 °C,
+    it gave a physically impossible answer and invented the name of a law. His rule of thumb: let the local
+    model read and summarize, let frontier models do the hard thinking, and check every number against
+    something the model did not produce.
+    In a second talk he showed how he keeps four research projects moving with one shared set of agents,
+    skills, and research rules. Every project uses the same folder layout, every session starts by reading
+    the plan and the last handoff and ends by writing them back, and an agent's finding counts only after
+    a separate agent reproduces the evidence. A new project starts with tested agents on day one.
+
 - number: 6
   date: 2026-11-20
   title: "Check the figure, not just the numbers"
