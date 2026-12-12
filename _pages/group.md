@@ -13,6 +13,11 @@ author_profile: true
 </style>
 
 <figure>
+  <img src="/images/news/agu2026-group.jpg" alt="WEAVE Lab members at the AGU26 Fall Meeting">
+  <figcaption>At the AGU26 Fall Meeting, San Francisco, December 2026. From left: Yichan Li, Oussama Romdhani, Youtong Zheng, Raymond Oware, Ashish Bhattarai.</figcaption>
+</figure>
+
+<figure>
   <img src="/images/group-2025.jpg" alt="WEAVE Lab group photo">
   <figcaption>The group in the lab, January 23, 2025.</figcaption>
 </figure>
