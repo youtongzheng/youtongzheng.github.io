@@ -58,6 +58,12 @@ These habits apply to day-to-day research in the group, especially in a student'
 - If the student can't explain a number without the agent, it is not trusted yet.
 - Join the group's Claude team and attend Friday AI Agent Day.
 
+### 9. What it takes to graduate
+
+- College minimum: one paper accepted and a second paper submitted. This is the floor, not the goal.
+- Group standard: by graduation, the student should be able to drive their own research. This doesn't mean working alone; they still ask Youtong and others for help. It means taking the initiative, bringing their own ideas to meetings, and taking an open question further themselves (explore it, find the problems, solve them).
+- A student who only makes progress when pushed has not met the standard, however many papers they have.
+
 ## Instructions for an AI agent helping a student
 
 1. Before analyzing a new dataset, ask for or produce basic characterization plots and sanity checks, including units.

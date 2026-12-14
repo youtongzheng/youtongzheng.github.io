@@ -171,4 +171,11 @@ Make sure your formal work can be reproduced: a paper, a formal presentation, or
 Use them heavily, and know when not to. Everyone uses AI agents now; what sets you apart is knowing when to use them and when not to, and when to trust them and when not to. Use them for the work: code, data processing, literature, turning analyses into reusable tools. Don't use them to replace your thinking: when you're learning something new or developing an idea, think first, then ask the agent what's wrong with your understanding. Trust a result only after you've checked it against something the agent didn't make, such as observations, a reference run, or a number you recompute yourself; "it ran" is not a check. If you can't explain a number without the agent, don't trust it yet. Join the group's Claude team and come to AI Agent Day on Fridays to learn from each other.
 </div>
 
+<div class="rule" markdown="1">
+### 9. What does it take to graduate with a PhD?
+Two things. The first is the college's minimum: one paper accepted and a second paper submitted. That is the floor, not the goal.
+
+The second is my standard for our group: by the time you graduate, you should be able to drive your own research. That doesn't mean working alone: you'll still ask me and others for help. It means you take the initiative, come to our meetings with your own ideas, and take an open question further yourself: exploring it, finding the problems, and solving them. If you only make progress when I push you, you are not ready to graduate, however many papers you have.
+</div>
+
 </div>
